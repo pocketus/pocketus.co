@@ -1,2 +1,0 @@
-# pocketus.co
-Pocketus website
